@@ -59,7 +59,7 @@ Status key: `[ ]` not started, `[~]` in progress, `[x]` approved.
 - Type-level tests (e.g. `expectTypeOf`) confirm the unions are exhaustive
 - No runtime logic besides error classes
 
-**Review checkpoint:** [ ] Types reviewed line by line. Naming and shapes are
+**Review checkpoint:** [~] Types reviewed line by line. Naming and shapes are
 hard to change later, so be strict here.
 
 ---
