@@ -59,7 +59,7 @@ Status key: `[ ]` not started, `[~]` in progress, `[x]` approved.
 - Type-level tests (e.g. `expectTypeOf`) confirm the unions are exhaustive
 - No runtime logic besides error classes
 
-**Review checkpoint:** [~] Types reviewed line by line. Naming and shapes are
+**Review checkpoint:** [x] Types reviewed line by line. Naming and shapes are
 hard to change later, so be strict here.
 
 ---
@@ -80,7 +80,7 @@ hard to change later, so be strict here.
 - Search confirms no direct `Date.now()`, `new Date()`, `Math.random()`, or
   `crypto.randomUUID()` outside `utils/`
 
-**Review checkpoint:** [ ] Determinism approach approved
+**Review checkpoint:** [~] Determinism approach approved
 
 ---
 
