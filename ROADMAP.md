@@ -35,7 +35,7 @@ Status key: `[ ]` not started, `[~]` in progress, `[x]` approved.
 - `tsconfig.json` contains `"strict": true`
 - CI is green on a pull request
 
-**Review checkpoint:** [ ] Toolchain approved
+**Review checkpoint:** [x] Toolchain approved
 
 ---
 
