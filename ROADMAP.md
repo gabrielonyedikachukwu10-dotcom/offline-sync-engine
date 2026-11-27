@@ -80,7 +80,7 @@ hard to change later, so be strict here.
 - Search confirms no direct `Date.now()`, `new Date()`, `Math.random()`, or
   `crypto.randomUUID()` outside `utils/`
 
-**Review checkpoint:** [~] Determinism approach approved
+**Review checkpoint:** [x] Determinism approach approved
 
 ---
 
@@ -102,7 +102,7 @@ hard to change later, so be strict here.
 - The memory adapter passes the full contract suite
 - The interface has no vendor-specific types or environment APIs
 
-**Review checkpoint:** [ ] Interface approved. Check that it can plausibly be
+**Review checkpoint:** [~] Interface approved. Check that it can plausibly be
 implemented on SQLite, IndexedDB, and AsyncStorage without changes.
 
 ---
